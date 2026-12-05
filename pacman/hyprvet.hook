@@ -1,0 +1,11 @@
+[Trigger]
+Operation = Upgrade
+Type = Package
+Target = hyprland
+Target = hyprland-git
+
+[Action]
+Description = Saving your Hyprland config and checking it against the new version...
+When = PreTransaction
+Exec = /usr/bin/hyprvet pacman-hook
+NeedsTargets
