@@ -8,7 +8,7 @@ license=('MIT')
 depends=('python' 'libarchive')
 optdepends=('hyprland: the thing being checked')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('8186830ba6cf899334dcec31f0793284b00dc0dd82ca74e58fe8916a5f21c7d7')
 
 check() {
   cd "$pkgname-$pkgver"
